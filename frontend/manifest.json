@@ -1,0 +1,13 @@
+{
+  "name": "SheShield",
+  "short_name": "SheShield",
+  "description": "Women's safety app with live location sharing",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#120810",
+  "theme_color": "#120810",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

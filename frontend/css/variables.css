@@ -1,0 +1,46 @@
+/* ── SheShield Design Tokens — Feminine Dark Theme ─────────────────────────── */
+:root {
+  /* Backgrounds */
+  --bg:           #120810;
+  --surface:      #1c0f1a;
+  --card:         #251522;
+  --card-hover:   #2e1b2c;
+
+  /* Brand */
+  --rose:         #d4537e;
+  --rose-light:   #e8789e;
+  --rose-dim:     rgba(212, 83, 126, 0.15);
+  --rose-border:  rgba(212, 83, 126, 0.3);
+
+  /* Semantic */
+  --danger:       #e05c6b;
+  --danger-dim:   rgba(224, 92, 107, 0.15);
+  --amber:        #e8a040;
+  --amber-dim:    rgba(232, 160, 64, 0.15);
+  --green:        #2bba8a;
+  --green-dim:    rgba(43, 186, 138, 0.15);
+  --purple:       #a06abf;
+  --purple-dim:   rgba(160, 106, 191, 0.15);
+
+  /* Text — DARK for readability */
+  --text:         #f0e8f0;
+  --text-soft:    #c4adc0;
+  --text-muted:   #7a6076;
+  --border:       rgba(212, 83, 126, 0.12);
+  --border-soft:  rgba(255, 255, 255, 0.06);
+
+  /* Typography */
+  --font:         'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+
+  /* Radius & Shadows */
+  --radius-sm:    8px;
+  --radius-md:    12px;
+  --radius-lg:    18px;
+  --radius-xl:    24px;
+  --shadow:       0 4px 24px rgba(0, 0, 0, 0.5);
+  --shadow-rose:  0 4px 20px rgba(212, 83, 126, 0.25);
+
+  /* Transitions */
+  --t:            0.18s ease;
+}
